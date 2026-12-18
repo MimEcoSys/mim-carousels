@@ -1,6 +1,6 @@
 {
-  "name": "MIM 3D carousel and mascots pack",
-  "version": "1.0",
+  "name": "MIM carousel and mascots pack",
+  "version": "1.1",
   "created_at_utc": "2026-12-18T13:32:55.847214+00:00",
   "entry": "README.md",
   "rules": "Карусели/3D-правила.md",
@@ -63,13 +63,18 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 2308,
-      "sha256": "0dd016a0980a87a483f9980197371f0014cecab30e181cac900dbfbaed64d0d6"
+      "bytes": 2752,
+      "sha256": "8d05164cc6df4b03234b2adb1af32b354add80aaa7b3d1d9c2b469abf4542491"
     },
     {
       "path": "README.md",
-      "bytes": 4492,
-      "sha256": "b06459e17725a6e92702fe0a828efbbd8acb44e96319e730ea40b9fdae1a2202"
+      "bytes": 5641,
+      "sha256": "2c112984bcacbfe4d0d1131bdde3bbedb1eb9f7d7a7f917dbad1b8619e630ba3"
+    },
+    {
+      "path": "skills/comic-carousel/SKILL.md",
+      "bytes": 7596,
+      "sha256": "4752159095490520042ecd3ed7f501a30782ae2a054f33d1f7750495513ea10e"
     },
     {
       "path": "tools/build_guide.py",
@@ -80,6 +85,16 @@
       "path": "tools/check_pack.py",
       "bytes": 553,
       "sha256": "171d473d622c382082f25b39b0d493848a200f7ef3bde16ed22ab7d7e04bf924"
+    },
+    {
+      "path": "Выпуски/ЛР-навыки-5/Материалы/scripts.json",
+      "bytes": 46500,
+      "sha256": "4105636cb53fd6c2bc07c90afc47409152ccdedfc61e86e80073432911df3e69"
+    },
+    {
+      "path": "Выпуски/ЛР-навыки-5/Материалы/Сценарии-комиксов.md",
+      "bytes": 48025,
+      "sha256": "7d099c0e499538f4fd4614e8c95214139838e789e99315b4169a50fc344b10f6"
     },
     {
       "path": "Карусели/3D-правила.md",
@@ -95,6 +110,21 @@
       "path": "Карусели/design-tokens.json",
       "bytes": 3061,
       "sha256": "a2ed72a9a00acaec7bd4b7e83f88c7801bbfbfeb960258dea257ea8c29b1eb2f"
+    },
+    {
+      "path": "Карусели/Исследование-комикса.md",
+      "bytes": 11078,
+      "sha256": "b0bd264643a63a40e14dde46086743aa71ce59162f51729ae49b7449766cba56"
+    },
+    {
+      "path": "Карусели/Комикс-изменения.md",
+      "bytes": 2045,
+      "sha256": "ede50890de1eede3787eb9bc080e4bd61b2c862e6e80bb4fa4d14f26c0d45993"
+    },
+    {
+      "path": "Карусели/Комикс-правила.md",
+      "bytes": 30431,
+      "sha256": "c0e3ec61f1c2d62975d29c4688e801bbbb2c03a8f5c12cfc01a074762787d4e2"
     },
     {
       "path": "Карусели/Решения-редактора.md",
@@ -123,8 +153,8 @@
     },
     {
       "path": "Маскоты/README.md",
-      "bytes": 5218,
-      "sha256": "8e3420890a0e81fc3d2ff5966479a412c687b5dd342db30d805e0051bbe91f83"
+      "bytes": 5652,
+      "sha256": "7cc7c8a0c3e70ffe35cb3e2236fe4fc08a4808c7e6eb58e706149d189d70652b"
     },
     {
       "path": "Маскоты/versions.json",
@@ -317,6 +347,16 @@
       "sha256": "a27fc17ebc9ec58397db4c47027ee684eadb0fd981a5d1c5f84785a18f273a5a"
     },
     {
+      "path": "Ресурсы/Шрифты/Neucha/Neucha.ttf",
+      "bytes": 141432,
+      "sha256": "7927bd6ce090fa032857dcbc3ad0e8b765c462d0a72a8779068132496b4e087d"
+    },
+    {
+      "path": "Ресурсы/Шрифты/Neucha/OFL.txt",
+      "bytes": 4370,
+      "sha256": "656a20870fbcb8f559f1c6308c1df90ac93d7cd0279aab49b43a43b5e58534e6"
+    },
+    {
       "path": "Ресурсы/Шрифты/OFL.txt",
       "bytes": 4387,
       "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
@@ -327,5 +367,18 @@
     "source_pack_version": "1.0",
     "imported_at_utc": "2026-12-18T17:49:42.567489+00:00",
     "changes": "README адаптирован для командного репозитория, добавлен .gitignore, уточнён статус размещения. Паспорта и визуальные образцы сохранены без изменений."
+  },
+  "profiles": {
+    "3D": "Карусели/3D-правила.md",
+    "comic": "Карусели/Комикс-правила.md"
+  },
+  "comic_extension": {
+    "version": "2.1",
+    "status": "editor_review",
+    "source": "previous comic rules 2.0; additions documented separately",
+    "research": "Карусели/Исследование-комикса.md",
+    "scripts": "Выпуски/ЛР-навыки-5/Материалы/Сценарии-комиксов.md",
+    "generated": false,
+    "published": false
   }
 }
