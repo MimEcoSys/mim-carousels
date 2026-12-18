@@ -1,0 +1,86 @@
+{
+  "title": "[Название]",
+  "version": "0.1",
+  "status": {
+    "scenario_shown": false,
+    "generated": false,
+    "self_review": false,
+    "editor_accepted": false,
+    "published": false
+  },
+  "source": {
+    "document": "[Источник]",
+    "section": "[Страница/раздел]",
+    "checked_at": "[Дата]",
+    "LPF": "[Файл/раздел актуального LPF]"
+  },
+  "reader_task": "[Работа читателя и ожидаемый результат]",
+  "idea": "[Одна идея]",
+  "problem": "[Что мешает и как влияет на работу]",
+  "cause": "[Почему возникло затруднение или расхождение]",
+  "example_type": "учебный / документальный",
+  "profile": "bit",
+  "background": "#F5F6F7",
+  "hero": {
+    "name": "Бит",
+    "version": "1.3",
+    "reference": "Маскоты/Бит.pdf",
+    "pages": [
+      3,
+      4
+    ],
+    "role": "[Служебная роль, не подпись в публичном тексте]"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "function": "обложка",
+      "text": "[Точный публичный текст]",
+      "prop_text": "[Отдельные надписи на предметах]",
+      "visual": "[Конкретный план, действие, материал, пустое поле под текст]",
+      "accent": "[Один акцент]",
+      "change": "[Что стало понятно или изменилось]",
+      "density": "свободная",
+      "src": "[Основание утверждения]",
+      "seam_to_next": null
+    }
+  ],
+  "seams": [
+    {
+      "from": 2,
+      "to": 3,
+      "element": "[Элемент]",
+      "meaning": "[Какие события связывает]",
+      "y_px": null
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "element": "[Элемент]",
+      "meaning": "[Какие события связывает]",
+      "y_px": null
+    }
+  ],
+  "save_material": "[Шаблон / правило / вопросы]",
+  "final_CTA": {
+    "action": "[Одно основное действие]",
+    "url": "[Проверенный URL, если нужен]",
+    "checked_at": "[Дата проверки]"
+  },
+  "caption": "[Текст подписи, учебный характер примера и ссылка при необходимости]",
+  "delivery": {
+    "cards_folder": "Карточки/",
+    "materials_folder": "Материалы/",
+    "source_layers": "[Что действительно редактируется]"
+  },
+  "checks": {
+    "full_size": false,
+    "preview_360": false,
+    "physical_phone": false,
+    "text_match": false,
+    "numbering": false,
+    "seams": false,
+    "identity": false,
+    "url": false
+  }
+}

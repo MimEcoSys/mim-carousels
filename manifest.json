@@ -1,0 +1,331 @@
+{
+  "name": "MIM 3D carousel and mascots pack",
+  "version": "1.0",
+  "created_at_utc": "2026-12-18T13:32:55.847214+00:00",
+  "entry": "README.md",
+  "rules": "Карусели/3D-правила.md",
+  "visual_guide": "3D-стиль.pdf",
+  "path_base": "pack_root",
+  "passports": [
+    {
+      "file": "Маскоты/Бит.pdf",
+      "pages": 12,
+      "sha256": "2b9f20c8418f04a6c00adf6bde61db25fc078620862140f912947905d5811ba2"
+    },
+    {
+      "file": "Маскоты/Дельта.pdf",
+      "pages": 12,
+      "sha256": "b70c01a159011a3d32cb1666dd72a377e40e71a164a15db6f32f92d81e401177"
+    },
+    {
+      "file": "Маскоты/Пик.pdf",
+      "pages": 12,
+      "sha256": "14e4374ff39135080b0ac51a68b586fc12f8756ec980ec4bdd958b89930dd48f"
+    }
+  ],
+  "font_license": "Ресурсы/Шрифты/OFL.txt",
+  "examples": {
+    "Дельта": "1.2 / 7 cards",
+    "Бит": "1.2 / 8 cards",
+    "Пик": "passport only; story being revised"
+  },
+  "checks": {
+    "relative_links": true,
+    "json_parse": true,
+    "passports_match_source": true,
+    "guide_pages": 10,
+    "example_card_dimensions": "1080×1350",
+    "text_contrast_on_neutral": {
+      "delta": {
+        "text": 9.3,
+        "muted": 5.16
+      },
+      "bit": {
+        "text": 12.3,
+        "muted": 5.43
+      },
+      "pik": {
+        "text": 6.23,
+        "muted": 5.16
+      }
+    }
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 33,
+      "sha256": "fa5b2d4433b835933b22140e01833a4972a0ee8532d76951286e3dd071994af0"
+    },
+    {
+      "path": "3D-стиль.pdf",
+      "bytes": 3976149,
+      "sha256": "2e62b0c82535e5a4a4d299d2c49646b78c76cac5e17db9e051aaebd4ecccfb1d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 2308,
+      "sha256": "0dd016a0980a87a483f9980197371f0014cecab30e181cac900dbfbaed64d0d6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4492,
+      "sha256": "b06459e17725a6e92702fe0a828efbbd8acb44e96319e730ea40b9fdae1a2202"
+    },
+    {
+      "path": "tools/build_guide.py",
+      "bytes": 7237,
+      "sha256": "7caff6e13983eafee774dac7fa6fbf8fea353da8929acd754b37800c0229fbd1"
+    },
+    {
+      "path": "tools/check_pack.py",
+      "bytes": 553,
+      "sha256": "171d473d622c382082f25b39b0d493848a200f7ef3bde16ed22ab7d7e04bf924"
+    },
+    {
+      "path": "Карусели/3D-правила.md",
+      "bytes": 21043,
+      "sha256": "d9556d516c3541e4e9174c8750c970598c1736266e90ffb67f04281d9afdc0d6"
+    },
+    {
+      "path": "Карусели/README.md",
+      "bytes": 889,
+      "sha256": "4f37e860064e4e017a49c5b7bf3b670a2073232865d188bbcb090c877f5ade33"
+    },
+    {
+      "path": "Карусели/design-tokens.json",
+      "bytes": 3061,
+      "sha256": "a2ed72a9a00acaec7bd4b7e83f88c7801bbfbfeb960258dea257ea8c29b1eb2f"
+    },
+    {
+      "path": "Карусели/Решения-редактора.md",
+      "bytes": 3846,
+      "sha256": "903f31cdf8fa78f39e7e966025549bdad446ffe9696c3ccbd2e30ea30b14bd17"
+    },
+    {
+      "path": "Карусели/Шаблоны/Задание.md",
+      "bytes": 2142,
+      "sha256": "d4739e7220453d0a313a6a2cdd004c7bb9387dccb4e24d7693618dd549dfae8b"
+    },
+    {
+      "path": "Карусели/Шаблоны/Проверка.md",
+      "bytes": 4662,
+      "sha256": "3d99eb92049fe9fc6eefdd7a0a019c19139fcc3cff2cd095b7fcc0d8b2c0dd40"
+    },
+    {
+      "path": "Карусели/Шаблоны/Промпт.md",
+      "bytes": 3830,
+      "sha256": "6f8ecccf9c52644e404bd44e5def72911fe2cd9d386c7ec89f87b5b73bc5abb2"
+    },
+    {
+      "path": "Карусели/Шаблоны/Сценарий.json",
+      "bytes": 2841,
+      "sha256": "e1c2fc3ac1c6b3620dd89e0297f53d2cd306e58f8232f54db4329536bd27f876"
+    },
+    {
+      "path": "Маскоты/README.md",
+      "bytes": 5218,
+      "sha256": "8e3420890a0e81fc3d2ff5966479a412c687b5dd342db30d805e0051bbe91f83"
+    },
+    {
+      "path": "Маскоты/versions.json",
+      "bytes": 530,
+      "sha256": "416dc7ef41edd762704ec1fd565679218e2a4f6664f3829e65802ad1e4730417"
+    },
+    {
+      "path": "Маскоты/Айдентика/Пик-знак.png",
+      "bytes": 46468,
+      "sha256": "7c635cec6a8142accb1eb994838209f430255a666c111913fdd32b28ed17780e"
+    },
+    {
+      "path": "Маскоты/Бит.pdf",
+      "bytes": 22375481,
+      "sha256": "2b9f20c8418f04a6c00adf6bde61db25fc078620862140f912947905d5811ba2"
+    },
+    {
+      "path": "Маскоты/Дельта.pdf",
+      "bytes": 20308467,
+      "sha256": "b70c01a159011a3d32cb1666dd72a377e40e71a164a15db6f32f92d81e401177"
+    },
+    {
+      "path": "Маскоты/Пик.pdf",
+      "bytes": 21468119,
+      "sha256": "14e4374ff39135080b0ac51a68b586fc12f8756ec980ec4bdd958b89930dd48f"
+    },
+    {
+      "path": "Маскоты/Референсы-3D/Бит-03.png",
+      "bytes": 867801,
+      "sha256": "fc64e5a87a1733669f65432bb5a8a36978180c9fadadc6bf3c3faed7e0c8fa18"
+    },
+    {
+      "path": "Маскоты/Референсы-3D/Бит-04.png",
+      "bytes": 1008927,
+      "sha256": "bc85a3f9728b27e29de639a4174c14c1149978ec09b280da78bf218a2d0133c8"
+    },
+    {
+      "path": "Маскоты/Референсы-3D/Дельта-03.png",
+      "bytes": 1105317,
+      "sha256": "0dc44790af732374d5bea53ba8ed4966e9820e90be36f7c8c5933c44b90320a3"
+    },
+    {
+      "path": "Маскоты/Референсы-3D/Пик-02.png",
+      "bytes": 346953,
+      "sha256": "32239137c036d161b6d659110c39cad3ede673f7eaf6599046679444a2f5ec06"
+    },
+    {
+      "path": "Маскоты/Референсы-3D/Пик-04.png",
+      "bytes": 677276,
+      "sha256": "180786c0f243d535bd7eafc9cbb2deefe7c512c3fd49e4ae6ba01905992e2df1"
+    },
+    {
+      "path": "ПЕРЕНОС.md",
+      "bytes": 2817,
+      "sha256": "1393cd4298d400d4b40a6385406a15494a54f549864a37fc88c938bfff38b321"
+    },
+    {
+      "path": "ПРОВЕРКА.md",
+      "bytes": 1813,
+      "sha256": "89bab96d27a77d190cc1985a488d8b56674488a83c85505223d25b011878b384"
+    },
+    {
+      "path": "Примеры/README.md",
+      "bytes": 2183,
+      "sha256": "1209f7a306af2f195c99405eb247eee9b41a07c0e1f80956628104b688458151"
+    },
+    {
+      "path": "Примеры/Бит/Диалог-03-04.png",
+      "bytes": 367643,
+      "sha256": "044bc22e163e1019e9598a263b4261e1e07778ad1406185ca28b143252ba2e30"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/01.png",
+      "bytes": 565074,
+      "sha256": "0511b9e0aee1b510a04a9da017122ec456e7f5b20991966dfc12e6188175f070"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/02.png",
+      "bytes": 767735,
+      "sha256": "79d3a31fea5ff4b8befead939a3b08bcbc631fbdc09634353bc76857a7ee3399"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/03.png",
+      "bytes": 496076,
+      "sha256": "aefa7c71a72eadf60598db19a742c7586b8ad4d4af8671cc89849fc4b51fae31"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/04.png",
+      "bytes": 790137,
+      "sha256": "95bb1b18b3efe8b5f678bc3dc5b3ed0057a5b141c3698ae4174e9c800df58f50"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/05.png",
+      "bytes": 635739,
+      "sha256": "14b7a34ced3d6baa33e6f1ed5c62c1e3870cdf008d0d92358d8a31adc3650a54"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/06.png",
+      "bytes": 468646,
+      "sha256": "db5876258d369a2feb159ddc65bfa0cf561f58a5d98963431f89774f67d9e9f6"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/07.png",
+      "bytes": 99711,
+      "sha256": "99ab33b10e37717e7eb17b27065fe7e551c8d36f294752d7ab90a563bd2e630f"
+    },
+    {
+      "path": "Примеры/Бит/Карточки/08.png",
+      "bytes": 335277,
+      "sha256": "ea8b17c5a92dd42b73803fe8f18b59d1c9016564f2fd3763a4362b3475963126"
+    },
+    {
+      "path": "Примеры/Бит/Обзор.png",
+      "bytes": 827141,
+      "sha256": "71e89577ede2ce5d6ca1e041682becec972dee8c936227c0ea5c7044ff23879f"
+    },
+    {
+      "path": "Примеры/Бит/Стык-05-06.png",
+      "bytes": 313360,
+      "sha256": "a782aaf3bb8b52d0cdd29ba4f00a0837c109c75cdc97a1630ac6312dc848b058"
+    },
+    {
+      "path": "Примеры/Бит/Сценарий.json",
+      "bytes": 9867,
+      "sha256": "1221720fa183043cdbec5e38dcb6278f36213fda981315695a8fbddfffb1d591"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/01.png",
+      "bytes": 463970,
+      "sha256": "25892ca5ebd5ff70359c8f71c2ab7852c7f4c83cea03298e282860b4b2ab4135"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/02.png",
+      "bytes": 676861,
+      "sha256": "7d62c3c553b0340782c440a18e3783f9a0c1ba34daae37b423d84ba09fc8439d"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/03.png",
+      "bytes": 105178,
+      "sha256": "e615e3283c16ec29c995671ecfe85648a925b267aa276e73c54b7dc29558aa85"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/04.png",
+      "bytes": 610919,
+      "sha256": "6f4a3ae44f1b31b5952e45e4d1679f4e029afdc4986455e4ad064a7445e4d9b5"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/05.png",
+      "bytes": 294760,
+      "sha256": "f8977322c420e822f4ad72ae8164ce23249182c6b98972cd92d898e021c53afa"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/06.png",
+      "bytes": 72738,
+      "sha256": "2f33092012281b00ba2987a30f821d50e88a9745f06580ed887314f37c463948"
+    },
+    {
+      "path": "Примеры/Дельта/Карточки/07.png",
+      "bytes": 315980,
+      "sha256": "5fe570303e7b850bab0cff2bc6ecd9e0e744f89208b4b85a53fe2aefe71554c8"
+    },
+    {
+      "path": "Примеры/Дельта/Обзор.png",
+      "bytes": 541867,
+      "sha256": "242b893b2f0f2f4213d9c6e5d3f7122680d85d4b2549edce69a540a41d0bf960"
+    },
+    {
+      "path": "Примеры/Дельта/Сценарий.json",
+      "bytes": 7383,
+      "sha256": "354d02d09eb35e440618ee690bf1e09eb7713a9388dfacbd44397d38c655f95f"
+    },
+    {
+      "path": "Ресурсы/Шрифты/Manrope-bold.ttf",
+      "bytes": 97520,
+      "sha256": "31a4afbb76e947059408779506bfcaa87eae30328db2abde8d12083909deb662"
+    },
+    {
+      "path": "Ресурсы/Шрифты/Manrope-book.ttf",
+      "bytes": 97500,
+      "sha256": "148f511527103ff5af1bc2bb341125de252c8f1bc180b8481573905cb6e4b6af"
+    },
+    {
+      "path": "Ресурсы/Шрифты/Manrope-heavy.ttf",
+      "bytes": 98080,
+      "sha256": "3be589378f9a0b297597657503548f87ef47afbb35f715db629a509c9dc00a18"
+    },
+    {
+      "path": "Ресурсы/Шрифты/Manrope-medium.ttf",
+      "bytes": 97580,
+      "sha256": "a27fc17ebc9ec58397db4c47027ee684eadb0fd981a5d1c5f84785a18f273a5a"
+    },
+    {
+      "path": "Ресурсы/Шрифты/OFL.txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    }
+  ],
+  "repository": "https://github.com/MimEcoSys/mim-carousels",
+  "repository_import": {
+    "source_pack_version": "1.0",
+    "imported_at_utc": "2026-12-18T17:49:42.567489+00:00",
+    "changes": "README адаптирован для командного репозитория, добавлен .gitignore, уточнён статус размещения. Паспорта и визуальные образцы сохранены без изменений."
+  }
+}

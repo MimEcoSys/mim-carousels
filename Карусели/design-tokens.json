@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "scope": "Профиль оформления 3D-каруселей МИМ по текущим пробам",
+  "canvas": {
+    "width": 1080,
+    "height": 1350,
+    "color_space": "RGB",
+    "format": "PNG",
+    "background": "#F5F6F7",
+    "white": "#FFFFFF",
+    "safe_left": 72,
+    "safe_right": 72,
+    "safe_top": 72
+  },
+  "font": {
+    "family": "Manrope",
+    "files": {
+      "regular": "Ресурсы/Шрифты/Manrope-book.ttf",
+      "medium": "Ресурсы/Шрифты/Manrope-medium.ttf",
+      "bold": "Ресурсы/Шрифты/Manrope-bold.ttf",
+      "extra_bold": "Ресурсы/Шрифты/Manrope-heavy.ttf"
+    },
+    "license": "Ресурсы/Шрифты/OFL.txt",
+    "headline_px": [
+      70,
+      96
+    ],
+    "body_px": [
+      40,
+      48
+    ],
+    "dialogue_px": [
+      40,
+      44
+    ],
+    "caption_px": [
+      34,
+      36
+    ],
+    "url_px": 33
+  },
+  "footer": {
+    "left": "System School",
+    "number_format": "{index:02}/{total:02}",
+    "left_x": 72,
+    "right_x": 1008,
+    "baseline_y": 1280,
+    "font_px": 27
+  },
+  "profiles": {
+    "delta": {
+      "text": "#25455D",
+      "prop": "#205C80",
+      "accent": "#53C7E5",
+      "muted": "#536B7C",
+      "line": "#D3DFE6"
+    },
+    "bit": {
+      "text": "#14352E",
+      "prop": "#14352E",
+      "accent": "#14352E",
+      "muted": "#506A60",
+      "line": "#CFDAD4"
+    },
+    "pik": {
+      "text": "#445F70",
+      "prop": "#14352E",
+      "accent": "#445F70",
+      "muted": "#536B7C",
+      "line": "#CFD8DE"
+    }
+  },
+  "speech": {
+    "fill": "#FFFFFF",
+    "outline": "#CFDAD4",
+    "outline_px": [
+      1,
+      1.5
+    ],
+    "labels": [
+      "Вы",
+      "Коллега"
+    ],
+    "tail": "к говорящему"
+  },
+  "mascots": {
+    "Бит": {
+      "version": "1.3",
+      "pdf": "Маскоты/Бит.pdf",
+      "3d_pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "Дельта": {
+      "version": "2.3",
+      "pdf": "Маскоты/Дельта.pdf",
+      "3d_pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "Пик": {
+      "version": "1.0",
+      "pdf": "Маскоты/Пик.pdf",
+      "3d_pages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "identity_page": 2,
+      "mark": "Маскоты/Айдентика/Пик-знак.png",
+      "identity_color": "#445F70"
+    }
+  },
+  "checks": {
+    "preview_width": 360,
+    "text_contrast_min": 4.5,
+    "large_text_contrast_min": 3,
+    "story_seam_pairs_for_7_9_cards": 2
+  },
+  "notes": [
+    "Длины и значения по истории, 7–9 не обязательное число.",
+    "Одежда дополнительных героев сохраняет паспортный цвет.",
+    "Цвета относятся к этим пробам, профиль нового выпуска фиксируется заданием.",
+    "PNG не содержит активной ссылки."
+  ],
+  "path_base": "pack_root"
+}
