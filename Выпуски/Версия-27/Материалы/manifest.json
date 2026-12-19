@@ -1,7 +1,7 @@
 {
-  "title": "Версия 27. А калькулятор не считает.",
-  "version": "Комикс-проба 1.2",
-  "scenario_version": "COM-01 1.1",
+  "title": "Версия 27. Релиз опять завтра.",
+  "version": "Комикс-проба 1.3",
+  "scenario_version": "COM-01 1.2",
   "rules": "comic 2.2",
   "format": [
     1080,
@@ -10,34 +10,34 @@
   "cards": 8,
   "panels": 13,
   "rhythm": "1–3–2–2–1–2–1–1",
-  "visual_notes": "Сохранены минимальные иллюстративные фоны. Новые сцены 03, 05, 07: неработающий расчёт, доработка, вопрос читателю. CTA 08 без изменений.",
+  "visual_notes": "Сохранены минимальные иллюстративные фоны. Новые сцены 02, 03 и 06: выбор цвета и графики задерживают релиз; доброжелательная ирония Дельты; возврат к кнопке после рабочей версии. CTA 08 без изменений.",
   "status": "На проверке",
   "editor_accepted": false,
   "published": false,
   "files": [
     {
       "name": "01.png",
-      "bytes": 741452,
-      "md5": "e0cd612ebc69e207d441d37587ba744f",
-      "sha256": "537e9b1cffc2fd5db89f297de54108f2bd4442b8adf359811d8a5ae7489d01c3"
+      "bytes": 735087,
+      "md5": "ad4a9b9b03e120df120291b4404d50c9",
+      "sha256": "2a99f6e18846e51ff364c51cc6547bc77f1c26e6ba778b315d14ad519213af16"
     },
     {
       "name": "02.png",
-      "bytes": 1129028,
-      "md5": "938538d32c028062e5e0ec6602a67014",
-      "sha256": "0efa39e25b11b0a98563cc913bbf0cb90261f7a8b92855a1b5ef21053f433711"
+      "bytes": 1322625,
+      "md5": "5419f14a4b9b1a96345ccbd8b1568e4a",
+      "sha256": "921a9275e08b54bf0aedd0231b5c3ba08e6cd294aa135645e140f083fdb595d6"
     },
     {
       "name": "03.png",
-      "bytes": 910348,
-      "md5": "544c22b1ed8e9d78bf59a052e2cf91c8",
-      "sha256": "06ea695ba3e40776bf0111ad1d7fca88907a60f592624dd4cf454ff3b04b6ae7"
+      "bytes": 924293,
+      "md5": "a6ecc677fd40383973f1db2929a76078",
+      "sha256": "d7ef5533c9c24d10edab6f37a27d46c15e4db30944d17c25b168d7b8dce39d28"
     },
     {
       "name": "04.png",
-      "bytes": 1234431,
-      "md5": "f8dc423d3074f22cb4f336f7331adeb1",
-      "sha256": "edc388fd2daa3ed9abb09a193a1da488d97f415c9a14c242ced027b7580f96d6"
+      "bytes": 1227162,
+      "md5": "ca972371a72b76d907348d2b39ae4a88",
+      "sha256": "67a80d2aec225586a7b3ae571e8f529069f9e8d42be36fe09ef1e20c3121f711"
     },
     {
       "name": "05.png",
@@ -47,15 +47,15 @@
     },
     {
       "name": "06.png",
-      "bytes": 892941,
-      "md5": "298d86e3c59e03a0ca1ca81d1a547f3a",
-      "sha256": "eeeed9968ca1e43d935085a46b619bd13a72cc8c81ea287ae3b1174c8d3370c6"
+      "bytes": 1188486,
+      "md5": "693566b41020d435ef0f590ec03dd69d",
+      "sha256": "5b0ad9623fefbd102e57b1b1ccf0a21826098957a6bd4976c14289423b1c0863"
     },
     {
       "name": "07.png",
-      "bytes": 1097308,
-      "md5": "f8f8f466327a39dd1f24b8360a07ced2",
-      "sha256": "bb5c92a903e508dafff6308a87bb911a60427d84b59749ce6f2655e15a9168a4"
+      "bytes": 1109459,
+      "md5": "2a8f779cbc79322d417360d2281fad2d",
+      "sha256": "2884e6078431ba7af011c17b7af050ae5e814fb998745d1ba93385615cfed6dd"
     },
     {
       "name": "08.png",
@@ -66,11 +66,11 @@
   ],
   "artwork_provenance": {
     "01": "retained from visual 1.1",
-    "02": "retained from visual 1.1",
-    "03": "revision-03.txt",
+    "02": "release-02.txt",
+    "03": "release-03.txt",
     "04": "retained from visual 1.1",
     "05": "revision-05.txt",
-    "06": "retained from visual 1.1",
+    "06": "release-06.txt",
     "07": "revision-07.txt",
     "08": "retained from visual 1.1"
   }
