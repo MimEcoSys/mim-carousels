@@ -1,7 +1,7 @@
 {
   "title": "Версия 27. Релиз опять завтра.",
-  "version": "Комикс-проба 1.3",
-  "scenario_version": "COM-01 1.2",
+  "version": "Комикс-проба 1.4",
+  "scenario_version": "COM-01 1.3",
   "rules": "comic 2.2",
   "format": [
     1080,
@@ -10,7 +10,7 @@
   "cards": 8,
   "panels": 13,
   "rhythm": "1–3–2–2–1–2–1–1",
-  "visual_notes": "Сохранены минимальные иллюстративные фоны. Новые сцены 02, 03 и 06: выбор цвета и графики задерживают релиз; доброжелательная ирония Дельты; возврат к кнопке после рабочей версии. CTA 08 без изменений.",
+  "visual_notes": "Точечная правка текста 04, 05 и 08: оценка в 20 минут, явный переход времени, обучение выделять главное. Все художественные иллюстрации сохранены.",
   "status": "На проверке",
   "editor_accepted": false,
   "published": false,
@@ -35,15 +35,15 @@
     },
     {
       "name": "04.png",
-      "bytes": 1227162,
-      "md5": "ca972371a72b76d907348d2b39ae4a88",
-      "sha256": "67a80d2aec225586a7b3ae571e8f529069f9e8d42be36fe09ef1e20c3121f711"
+      "bytes": 1210437,
+      "md5": "b973d2ca5569e5b8e256339b859c5045",
+      "sha256": "0c1fa8576b7db7591d5e2be677a5b4ce2a2b2a4de0ecfc6a13c306e407b52cad"
     },
     {
       "name": "05.png",
-      "bytes": 1213631,
-      "md5": "caaf87a02bf83ea527af16b9aeb19b32",
-      "sha256": "367e83fb08a8a0abc66a3d30dece7f55fce4c1ce8ee8a50ff7ddcbfec5f81518"
+      "bytes": 1224379,
+      "md5": "f506fd6e5d30c0ee8208852e6e354ab5",
+      "sha256": "6b354c46c7bebb70eacd619140f81841415604b427b2d1a773872e45156826d1"
     },
     {
       "name": "06.png",
@@ -59,9 +59,9 @@
     },
     {
       "name": "08.png",
-      "bytes": 640779,
-      "md5": "cdb86f92301ea5ff1808dc6fa140ee8b",
-      "sha256": "635ed801ea5f81bba3aaad53a855ed4047fdf684c8571a60ed3ef2e2e80542ec"
+      "bytes": 650111,
+      "md5": "6a4fce60209aee391107c087862a2940",
+      "sha256": "dbc6ab8a15158726ee92a6cd8dfb6ce8aaa9b4d9e887aedb8e09902b86f68e5a"
     }
   ],
   "artwork_provenance": {
@@ -73,5 +73,11 @@
     "06": "release-06.txt",
     "07": "revision-07.txt",
     "08": "retained from visual 1.1"
-  }
+  },
+  "changed_cards": [
+    "04",
+    "05",
+    "08"
+  ],
+  "artwork_changed": false
 }

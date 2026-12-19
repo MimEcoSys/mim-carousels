@@ -1,6 +1,6 @@
 {
   "name": "MIM carousel and mascots pack",
-  "version": "1.4",
+  "version": "1.5",
   "created_at_utc": "2026-12-18T13:32:55.847214+00:00",
   "entry": "README.md",
   "rules": "Карусели/3D-правила.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6267,
-      "sha256": "77a61d95e26e6cb194edf5a9666d2b89535a337384186616c9d47ec257504c5e"
+      "bytes": 6328,
+      "sha256": "060e76aec1800273370c02aff0278d42ef693b100f4734a197934c85ae219aa8"
     },
     {
       "path": "skills/comic-carousel/SKILL.md",
@@ -88,8 +88,8 @@
     },
     {
       "path": "Выпуски/Версия-27/README.md",
-      "bytes": 2309,
-      "sha256": "c42bd9141fd3cf2312eec00ea5bd9503b297fd2f9443f2818ed7bbe71b11c912"
+      "bytes": 2835,
+      "sha256": "a283298c4c48f0de19f4696f5b640f1fe40c62a0c61f73ff22062391ddd6a9e7"
     },
     {
       "path": "Выпуски/Версия-27/Карточки/01.png",
@@ -108,13 +108,13 @@
     },
     {
       "path": "Выпуски/Версия-27/Карточки/04.png",
-      "bytes": 1227162,
-      "sha256": "67a80d2aec225586a7b3ae571e8f529069f9e8d42be36fe09ef1e20c3121f711"
+      "bytes": 1210437,
+      "sha256": "0c1fa8576b7db7591d5e2be677a5b4ce2a2b2a4de0ecfc6a13c306e407b52cad"
     },
     {
       "path": "Выпуски/Версия-27/Карточки/05.png",
-      "bytes": 1213631,
-      "sha256": "367e83fb08a8a0abc66a3d30dece7f55fce4c1ce8ee8a50ff7ddcbfec5f81518"
+      "bytes": 1224379,
+      "sha256": "6b354c46c7bebb70eacd619140f81841415604b427b2d1a773872e45156826d1"
     },
     {
       "path": "Выпуски/Версия-27/Карточки/06.png",
@@ -128,28 +128,28 @@
     },
     {
       "path": "Выпуски/Версия-27/Карточки/08.png",
-      "bytes": 640779,
-      "sha256": "635ed801ea5f81bba3aaad53a855ed4047fdf684c8571a60ed3ef2e2e80542ec"
+      "bytes": 650111,
+      "sha256": "dbc6ab8a15158726ee92a6cd8dfb6ce8aaa9b4d9e887aedb8e09902b86f68e5a"
     },
     {
       "path": "Выпуски/Версия-27/Материалы/manifest.json",
-      "bytes": 2595,
-      "sha256": "e41ba935527ec2754ba1c994b1386ffb35b672aec343fc5c27e1d342b6c02dd8"
+      "bytes": 2580,
+      "sha256": "09f16671b2a00c62d2d4fdc641aed507a70201c530b7f0abdd94fa77da9ef144"
     },
     {
       "path": "Выпуски/Версия-27/Материалы/Обзор.png",
-      "bytes": 1196158,
-      "sha256": "81564b5a71b1fba4cf4ef6e831e8ba2319b5f489548bfb1a0d97cf13b2247f59"
+      "bytes": 1202717,
+      "sha256": "334acc7b851478c938dc89a300443044df88d6f47d51b1c43482b3b4fa6f2e0e"
     },
     {
       "path": "Выпуски/Версия-27/Материалы/Подпись.txt",
-      "bytes": 1181,
-      "sha256": "8ee590428c95a14e8d8e85fc52b55dfa233b154cd28ecd5ef3d09489be01b532"
+      "bytes": 1406,
+      "sha256": "6328cf9e62ad1f0f0876687ce5cffa3ac5a846f85402576bcec032c6dda1fd69"
     },
     {
       "path": "Выпуски/Версия-27/Материалы/Проверка.md",
-      "bytes": 4587,
-      "sha256": "d8acefb0975a90237a3a29a961b6bc6ed4109badcf5db58a67bfa79d5303051b"
+      "bytes": 3584,
+      "sha256": "9dca12b5b850393395b1998886468ecb16a418c580a9071557c96b28ebe855f6"
     },
     {
       "path": "Выпуски/Версия-27/Материалы/Промпты.md",
@@ -158,18 +158,18 @@
     },
     {
       "path": "Выпуски/Версия-27/Материалы/Сценарий.json",
-      "bytes": 18400,
-      "sha256": "a4f3f5619cd168f5ee193863acc0d5808705ac6ab5232c3a0a8d339261413dc7"
+      "bytes": 19348,
+      "sha256": "3d2bd73728806b268511c1f9e2c0883ceee8f85f387caa4d6cb64dc4825cd366"
     },
     {
       "path": "Выпуски/ЛР-навыки-5/Материалы/scripts.json",
-      "bytes": 50475,
-      "sha256": "71f42630059f47238742b9b4fda9eca733f32e549daefed003438daa64af64fd"
+      "bytes": 51427,
+      "sha256": "9edc1f8fee14259a68afeed40ca54e7d6f1d4a13fa858d1ac0378f3ba90f6209"
     },
     {
       "path": "Выпуски/ЛР-навыки-5/Материалы/Сценарии-комиксов.md",
-      "bytes": 51773,
-      "sha256": "070508342d5536164e18674bae1471dd4863cd0983b8b0bb9370732c0fdad4dd"
+      "bytes": 52649,
+      "sha256": "b8e55a5828b4116b62f9965b70dbe3317e13a6d52b5555281df55d2cc5966d86"
     },
     {
       "path": "Карусели/3D-правила.md",
@@ -288,8 +288,8 @@
     },
     {
       "path": "ПРОВЕРКА.md",
-      "bytes": 4475,
-      "sha256": "5b8e2db71a0c24bbecfe17080dd149625233666656a17441498310b5f624fcf4"
+      "bytes": 3365,
+      "sha256": "588ca929779e61e29df24f56e00bd7672cf097d0387c3fddb844a20530c812a4"
     },
     {
       "path": "Примеры/README.md",
@@ -456,9 +456,9 @@
     "generated": true,
     "published": false,
     "generated_release": "Выпуски/Версия-27/README.md",
-    "generated_release_version": "1.3",
+    "generated_release_version": "1.4",
     "other_scripts_generated": false,
-    "scenario_version": "COM-01 1.2"
+    "scenario_version": "COM-01 1.3"
   },
-  "updated_at_utc": "2026-12-19T06:11:29.226342+00:00"
+  "updated_at_utc": "2026-12-19T06:40:57.824174+00:00"
 }
