@@ -1,6 +1,6 @@
 {
   "name": "MIM carousel and mascots pack",
-  "version": "1.1",
+  "version": "1.2",
   "created_at_utc": "2026-12-18T13:32:55.847214+00:00",
   "entry": "README.md",
   "rules": "Карусели/3D-правила.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5641,
-      "sha256": "2c112984bcacbfe4d0d1131bdde3bbedb1eb9f7d7a7f917dbad1b8619e630ba3"
+      "bytes": 6128,
+      "sha256": "b9c994f8862ca5ee10d8e95dae40ac31082bb43c4ad371200321fca99c0d1b97"
     },
     {
       "path": "skills/comic-carousel/SKILL.md",
@@ -87,14 +87,89 @@
       "sha256": "171d473d622c382082f25b39b0d493848a200f7ef3bde16ed22ab7d7e04bf924"
     },
     {
+      "path": "Выпуски/Версия-27/README.md",
+      "bytes": 2399,
+      "sha256": "f618bdf250839222bcc6c5c6f471eb21c6fbef10648ecce85f9f1cdd5c44201e"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/01.png",
+      "bytes": 742962,
+      "sha256": "5cc862a6556aa890ce96c5d3a328c908c5d8b01203db3e5268a5a7c7beb769e8"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/02.png",
+      "bytes": 1128218,
+      "sha256": "826e021f77f0e895ef0cf4a31519f918c3b2dbda89f930f9e882e5b217034bd4"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/03.png",
+      "bytes": 666652,
+      "sha256": "d68ff665cbd4dbd374a593530fb31af2d9c40385fb6d1edbbaf2058bc3fa943c"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/04.png",
+      "bytes": 1240790,
+      "sha256": "45aa5ba9f689c29ea6f3aea1c0d1e2371e8e8c38164affd2a1ad720ef8a4c710"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/05.png",
+      "bytes": 665352,
+      "sha256": "3fe977115e0f59a20b20a51523f568f48eff565ac3876b8c9f7464d534411719"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/06.png",
+      "bytes": 890374,
+      "sha256": "4183242f6b0b9f1ffd37ac26456ba4bffb9c1803ce34d32a3d61f6b7d7c8b853"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/07.png",
+      "bytes": 575407,
+      "sha256": "402ce666e33e7dcd9dee55aafaded20d0625e93cc6b677fc32f686303739815a"
+    },
+    {
+      "path": "Выпуски/Версия-27/Карточки/08.png",
+      "bytes": 640779,
+      "sha256": "635ed801ea5f81bba3aaad53a855ed4047fdf684c8571a60ed3ef2e2e80542ec"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/manifest.json",
+      "bytes": 2179,
+      "sha256": "4bd1855df7928644c43fb429750f04ff94f780a95c0d73d34908469f37b601fd"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/Обзор.png",
+      "bytes": 950903,
+      "sha256": "2977a59e0134593aaab2ec2c425e9e9b6949b7d2f39cccd467e02ba96eda2ea4"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/Подпись.txt",
+      "bytes": 450,
+      "sha256": "bb8cce5f3010a4f6d70b270edbfc9c99890289625aacbcca07ab3c401b73cfc5"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/Проверка.md",
+      "bytes": 4445,
+      "sha256": "2430ceef879b15a38d0dc02fd8a0e4d9e38526fc80043a2b5216378ac57d8ca3"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/Промпты.md",
+      "bytes": 45426,
+      "sha256": "cc6174d27ff1630fdc2fa619a0bb52dab1bb60dd65b48aa580a06dc943ff24f9"
+    },
+    {
+      "path": "Выпуски/Версия-27/Материалы/Сценарий.json",
+      "bytes": 14445,
+      "sha256": "a6a81aada48e18c3117d54520c5112ea68923faf198b3eb1717c3c26382eaa88"
+    },
+    {
       "path": "Выпуски/ЛР-навыки-5/Материалы/scripts.json",
       "bytes": 46500,
       "sha256": "4105636cb53fd6c2bc07c90afc47409152ccdedfc61e86e80073432911df3e69"
     },
     {
       "path": "Выпуски/ЛР-навыки-5/Материалы/Сценарии-комиксов.md",
-      "bytes": 48025,
-      "sha256": "7d099c0e499538f4fd4614e8c95214139838e789e99315b4169a50fc344b10f6"
+      "bytes": 48143,
+      "sha256": "7758648751975777760ca925da01e369be1a125c090c08945c8f5e48bb511f61"
     },
     {
       "path": "Карусели/3D-правила.md",
@@ -213,8 +288,8 @@
     },
     {
       "path": "ПРОВЕРКА.md",
-      "bytes": 1813,
-      "sha256": "89bab96d27a77d190cc1985a488d8b56674488a83c85505223d25b011878b384"
+      "bytes": 3422,
+      "sha256": "708656e49e81b09ab6264dddc2f302f4402be0fa19f888e7252f158949850bf0"
     },
     {
       "path": "Примеры/README.md",
@@ -378,7 +453,10 @@
     "source": "previous comic rules 2.0; additions documented separately",
     "research": "Карусели/Исследование-комикса.md",
     "scripts": "Выпуски/ЛР-навыки-5/Материалы/Сценарии-комиксов.md",
-    "generated": false,
-    "published": false
+    "generated": true,
+    "published": false,
+    "generated_release": "Выпуски/Версия-27/README.md",
+    "generated_release_version": "1.1",
+    "other_scripts_generated": false
   }
 }

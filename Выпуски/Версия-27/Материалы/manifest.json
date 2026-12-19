@@ -1,0 +1,67 @@
+{
+  "title": "Версия 27. А показать всё ещё нечего.",
+  "version": "Комикс-проба 1.1",
+  "scenario_version": "COM-01 1.0",
+  "rules": "comic 2.1",
+  "format": [
+    1080,
+    1350
+  ],
+  "cards": 8,
+  "panels": 12,
+  "rhythm": "1–3–1–2–1–2–1–1",
+  "background_change": "Минимальные иллюстративные фоны, живые кривые линии, свободная штриховка и белое поле. Персонажи и текст сохранены.",
+  "status": "На проверке",
+  "editor_accepted": false,
+  "published": false,
+  "files": [
+    {
+      "name": "01.png",
+      "bytes": 742962,
+      "md5": "50f621bb6731751e602f76e276878520",
+      "sha256": "5cc862a6556aa890ce96c5d3a328c908c5d8b01203db3e5268a5a7c7beb769e8"
+    },
+    {
+      "name": "02.png",
+      "bytes": 1128218,
+      "md5": "9a84c1fb0039cf10d347f08c171da9c6",
+      "sha256": "826e021f77f0e895ef0cf4a31519f918c3b2dbda89f930f9e882e5b217034bd4"
+    },
+    {
+      "name": "03.png",
+      "bytes": 666652,
+      "md5": "9bd44299ab14eaad038c2fefc4f04d5e",
+      "sha256": "d68ff665cbd4dbd374a593530fb31af2d9c40385fb6d1edbbaf2058bc3fa943c"
+    },
+    {
+      "name": "04.png",
+      "bytes": 1240790,
+      "md5": "89fb2987f0f900f81fc08109ecacfa75",
+      "sha256": "45aa5ba9f689c29ea6f3aea1c0d1e2371e8e8c38164affd2a1ad720ef8a4c710"
+    },
+    {
+      "name": "05.png",
+      "bytes": 665352,
+      "md5": "d00b7d0e1eab6bb37210e7c20966a6f9",
+      "sha256": "3fe977115e0f59a20b20a51523f568f48eff565ac3876b8c9f7464d534411719"
+    },
+    {
+      "name": "06.png",
+      "bytes": 890374,
+      "md5": "1104c9513a0b12f6011a3c2685561ec7",
+      "sha256": "4183242f6b0b9f1ffd37ac26456ba4bffb9c1803ce34d32a3d61f6b7d7c8b853"
+    },
+    {
+      "name": "07.png",
+      "bytes": 575407,
+      "md5": "17db406fd6a222c6dbd0939f86436d83",
+      "sha256": "402ce666e33e7dcd9dee55aafaded20d0625e93cc6b677fc32f686303739815a"
+    },
+    {
+      "name": "08.png",
+      "bytes": 640779,
+      "md5": "cdb86f92301ea5ff1808dc6fa140ee8b",
+      "sha256": "635ed801ea5f81bba3aaad53a855ed4047fdf684c8571a60ed3ef2e2e80542ec"
+    }
+  ]
+}
